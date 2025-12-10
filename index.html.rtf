@@ -1,0 +1,290 @@
+{\rtf1\ansi\ansicpg950\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="zh-Hant">\
+<head>\
+    <meta charset="UTF-8">\
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+    <title>\uc0\u25105 \u30340 \u23560 \u23660 \u26053 \u36938 App - \u33707 \u34349 \u36842 \u29256 </title>\
+    <link href="https://fonts.googleapis.com/css2?family=Zhi+Mang+Xing&family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">\
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">\
+    \
+    <style>\
+        /* \uc0\u33707 \u34349 \u36842 \u33394 \u31995 \u35722 \u25976  */\
+        :root \{\
+            --primary: #8CAAAA; /* \uc0\u33707 \u34349 \u36842 \u34253 \u32160  - \u20027 \u33394  */\
+            --bg: #F0F0F0;      /* \uc0\u33707 \u34349 \u36842 \u28784 \u30333  - \u32972 \u26223  */\
+            --accent: #BFA8A2;  /* \uc0\u33707 \u34349 \u36842 \u31881 \u35088  - \u36628 \u33394 /\u24375 \u35519  */\
+            --text: #4A4A4A;    /* \uc0\u28145 \u28784  - \u25991 \u23383  */\
+        \}\
+\
+        body \{\
+            font-family: 'Noto Sans TC', sans-serif;\
+            background-color: var(--bg);\
+            color: var(--text);\
+            margin: 0; \
+            padding-bottom: 70px; /* \uc0\u30041 \u32102  Tab Bar \u30340 \u31354 \u38291  */\
+        \}\
+\
+        /* \uc0\u25163 \u23531 \u39080 \u26684 \u23383 \u39636 \u25033 \u29992  */\
+        h1, h2, .handwriting \{\
+            font-family: 'Zhi Mang Xing', cursive;\
+            font-weight: normal; \
+        \}\
+\
+        header \{\
+            background-color: var(--primary);\
+            color: white;\
+            text-align: center;\
+            padding: 1rem;\
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);\
+            position: sticky; top: 0; z-index: 10;\
+        \}\
+\
+        .container \{ padding: 15px; \}\
+\
+        /* \uc0\u34892 \u31243 \u21345 \u29255 \u35373 \u35336  */\
+        .card \{\
+            background: white;\
+            border-radius: 12px;\
+            padding: 15px;\
+            margin-bottom: 15px;\
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08); \
+            border-left: 6px solid var(--primary);\
+        \}\
+\
+        .card-title \{ font-size: 1.1rem; font-weight: 700; margin-bottom: 5px; color: var(--text); \}\
+        .time \{ font-weight: bold; color: var(--primary); margin-right: 10px; \}\
+        .detail \{ font-size: 0.9rem; color: #777; margin-top: 5px; \}\
+        .action-link \{ color: var(--accent); text-decoration: none; margin-left: 10px; \}\
+\
+        /* \uc0\u36092 \u29289 \u28165 \u21934 \u27171 \u24335  */\
+        .list-item \{\
+            display: flex; align-items: center; margin-bottom: 10px;\
+            padding: 8px 0;\
+            border-bottom: 1px solid #ddd;\
+        \}\
+        .list-item input[type="checkbox"] \{\
+            appearance: none;\
+            width: 20px; height: 20px;\
+            border: 2px solid var(--accent);\
+            border-radius: 5px;\
+            margin-right: 10px;\
+            cursor: pointer;\
+            transition: all 0.2s;\
+        \}\
+        .list-item input[type="checkbox"]:checked \{\
+            background-color: var(--accent);\
+            border-color: var(--accent);\
+        \}\
+        .list-item.checked .item-name \{\
+            text-decoration: line-through;\
+            color: #aaa;\
+        \}\
+        \
+        /* \uc0\u24037 \u20855 \u31665 \u27171 \u24335  */\
+        .tool-box a \{\
+            display: block;\
+            text-align: center;\
+            background-color: white;\
+            padding: 20px;\
+            border-radius: 12px;\
+            margin-bottom: 15px;\
+            text-decoration: none;\
+            color: var(--text);\
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);\
+            transition: background-color 0.2s;\
+        \}\
+        .tool-box a:hover \{\
+            background-color: var(--bg);\
+        \}\
+        .tool-icon \{\
+            font-size: 2rem;\
+            color: var(--primary);\
+            margin-bottom: 5px;\
+        \}\
+        .tool-name \{\
+            font-weight: bold;\
+        \}\
+\
+        /* \uc0\u24213 \u37096 \u23566 \u33322 \u21015  (Tab Bar) */\
+        .nav-bar \{\
+            position: fixed; bottom: 0; width: 100%;\
+            background: white; display: flex;\
+            justify-content: space-around; padding: 10px 0;\
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);\
+            z-index: 20;\
+        \}\
+\
+        .nav-item \{ \
+            text-align: center; \
+            color: #999; \
+            text-decoration: none; \
+            font-size: 12px; \
+            padding: 5px;\
+            flex: 1;\
+        \}\
+        .nav-item i \{ font-size: 1.2rem; display: block; margin-bottom: 2px; \}\
+        .nav-item.active \{ color: var(--primary); font-weight: bold; \}\
+        \
+        /* \uc0\u38577 \u34255 \u26410 \u36984 \u20013 \u30340 \u20839 \u23481  */\
+        .tab-content \{ display: none; \}\
+\
+    </style>\
+</head>\
+<body>\
+\
+<header>\
+    <h1 class="handwriting" style="margin:0;">\uc0\u25105 \u30340 \u23560 \u23660 \u26053 \u31243 \u35215 \u21123 </h1>\
+</header>\
+\
+<div class="container">\
+    \
+    <div id="tab-itinerary" class="tab-content">\
+        <h2 class="handwriting" style="border-bottom: 2px dashed var(--accent);">2026/02/23 \uc0\u31532 \u19968 \u22825 : \u25269 \u36948 \u22823 \u38442 </h2>\
+        \
+        <div class="card">\
+            <div class="card-title">\uc0\u26691 \u22290 \u27231 \u22580  T1 \u30331 \u27231 </div>\
+            <div class="detail"><span class="time">06:00 - 07:40</span> \uc0\u26143 \u23431 \u33322 \u31354  JX820 (TPE\u8594 KIX)</div>\
+            <div class="detail">\uc0\u20633 \u35387 \u65306 \u34892 \u26446  23 \u20844 \u26020 /\u20154 </div>\
+        </div>\
+\
+        <div class="card">\
+            <div class="card-title">\uc0\u22825 \u29579 \u23546 \u31449 \u65306 \u23492 \u25918 \u34892 \u26446 \u33287 \u21320 \u39184 </div>\
+            <div class="detail"><span class="time">13:30 - 14:15</span> Q\'92s Mall \uc0\u25110  MIO \u32654 \u39135 \u34903 </div>\
+            <div class="detail">\uc0\u20132 \u36890 \u65306 JR \u38364 \u31354 \u24555 \u36895  (1,190 \u20870 )</div>\
+            <div class="detail">\
+                <a href="#" class="action-link"><i class="fas fa-map-marker-alt"></i> \uc0\u22320 \u22294 </a> \
+                <a href="#" class="action-link"><i class="fas fa-edit"></i> \uc0\u32232 \u36655 </a>\
+            </div>\
+        </div>\
+        \
+        <h2 class="handwriting" style="border-bottom: 2px dashed var(--accent); opacity: 0.5;">2026/02/24 (\uc0\u35215 \u21123 \u20013 ...)</h2>\
+        <div class="card" style="border-left-color: #ccc;">\
+             <div class="detail">\uc0\u40670 \u25802 \u26032 \u22686 \u34892 \u31243 \u65292 \u25110 \u25552 \u20379 \u32102 \u25105 \u65281 </div>\
+        </div>\
+\
+    </div>\
+    \
+    <div id="tab-mustbuy" class="tab-content">\
+        <h2 class="handwriting" style="border-bottom: 2px solid var(--accent);">\uc0\u55356 \u57217  \u24517 \u36023 \u25512 \u34214 \u28165 \u21934  (\u25353 \u21312 \u22495 )</h2>\
+        \
+        <div class="card" style="border-left-color: var(--accent);">\
+            <div class="card-title" style="color: var(--accent);">\uc0\u22823 \u38442 \u21312 \u22495  (Osaka)</div>\
+            <div class="list-item">\uc0\u40845 \u35282 \u25955 \u21897 \u31958  (\u32160 \u37941 \u30418 ) - \u32102 \u38263 \u36649 </div>\
+            <div class="list-item">Pocky \uc0\u26997 \u32048  - \u38480 \u23450 \u21475 \u21619 </div>\
+        </div>\
+        \
+        <div class="card" style="border-left-color: var(--accent);">\
+            <div class="card-title" style="color: var(--accent);">\uc0\u20140 \u37117 \u21312 \u22495  (Kyoto)</div>\
+            <div class="list-item">\uc0\u25273 \u33590 \u29983 \u20843 \u27211  - \u22303 \u29986 </div>\
+        </div>\
+    </div>\
+    \
+    <div id="tab-shopping" class="tab-content">\
+        <h2 class="handwriting" style="border-bottom: 2px solid var(--accent);">\uc0\u55357 \u57042  \u36092 \u29289 \u28165 \u21934  (\u21487 \u21246 \u36984 )</h2>\
+        \
+        <div class="card" style="border-left-color: var(--accent);">\
+            <div class="list-item">\
+                <input type="checkbox" id="item1" onchange="toggleChecked(this)">\
+                <label for="item1" class="item-name">Dyson \uc0\u21561 \u39080 \u27231 </label>\
+                <div class="detail" style="margin-left: auto;">(1 \uc0\u21488 , \u20633 \u35387 : Bic Camera)</div>\
+            </div>\
+            \
+            <div class="list-item checked">\
+                <input type="checkbox" id="item2" checked onchange="toggleChecked(this)">\
+                <label for="item2" class="item-name">Royce \uc0\u29983 \u24039 \u20811 \u21147 </label>\
+                <div class="detail" style="margin-left: auto;">(3 \uc0\u30418 , \u20633 \u35387 : \u20919 \u34255 )</div>\
+            </div>\
+            \
+            <div class="list-item">\
+                <input type="checkbox" id="item3" onchange="toggleChecked(this)">\
+                <label for="item3" class="item-name">\uc0\u26032 \u22686 \u21830 \u21697  (\u21517 \u31281 /\u25976 \u37327 /\u20633 \u35387 )</label>\
+            </div>\
+            <p style="text-align: right; color: var(--accent); font-weight: bold;">[+] \uc0\u26032 \u22686 \u21830 \u21697 </p>\
+        </div>\
+        \
+    </div>\
+    \
+    <div id="tab-tools" class="tab-content">\
+        <h2 class="handwriting" style="border-bottom: 2px solid var(--accent);">\uc0\u9881 \u65039  \u23526 \u29992 \u24037 \u20855 \u31665 </h2>\
+        \
+        <div class="tool-box">\
+            <a href="https://translate.google.com/?hl=zh-TW&sl=auto&tl=zh-TW&op=translate" target="_blank">\
+                <i class="fas fa-language tool-icon"></i>\
+                <div class="tool-name">Google \uc0\u32763 \u35695  (\u25163 \u27231 \u29256 \u36899 \u32080 )</div>\
+            </a>\
+            \
+            <a href="#">\
+                <i class="fas fa-calculator tool-icon"></i>\
+                <div class="tool-name">\uc0\u21295 \u29575 \u35336 \u31639 </div>\
+                <small>TWD \uc0\u8652  JPY</small>\
+            </a>\
+            \
+            <a href="#">\
+                <i class="fas fa-users tool-icon"></i>\
+                <div class="tool-name">AA \uc0\u20998 \u24115 \u35336 \u31639 </div>\
+            </a>\
+            \
+            <a href="#">\
+                <i class="fas fa-cloud-sun tool-icon"></i>\
+                <div class="tool-name">\uc0\u22825 \u27683  Widget</div>\
+                <small>\uc0\u22823 \u38442  \u23546 \u30000 \u30010 </small>\
+            </a>\
+        </div>\
+    </div>\
+    \
+</div>\
+\
+<nav class="nav-bar">\
+    <a href="#" class="nav-item active" data-tab="tab-itinerary" onclick="showTab('tab-itinerary', this)"><i class="fas fa-map-marker-alt"></i><br>\uc0\u34892 \u31243 </a>\
+    <a href="#" class="nav-item" data-tab="tab-mustbuy" onclick="showTab('tab-mustbuy', this)"><i class="fas fa-gifts"></i><br>\uc0\u24517 \u36023 \u25512 \u34214 </a>\
+    <a href="#" class="nav-item" data-tab="tab-shopping" onclick="showTab('tab-shopping', this)"><i class="fas fa-shopping-cart"></i><br>\uc0\u36092 \u29289 </a>\
+    <a href="#" class="nav-item" data-tab="tab-tools" onclick="showTab('tab-tools', this)"><i class="fas fa-tools"></i><br>\uc0\u24037 \u20855 </a>\
+</nav>\
+\
+<script>\
+    // \uc0\u38928 \u35373 \u39023 \u31034 \u31532 \u19968 \u20491 \u38913 \u31844  (\u34892 \u31243 )\
+    document.addEventListener('DOMContentLoaded', () => \{\
+        // \uc0\u21021 \u22987 \u21270 \u26178 \u65292 \u27298 \u26597 \u32178 \u22336 \u26159 \u21542 \u26377 \u25351 \u23450 \u38913 \u31844 \u65292 \u21542 \u21063 \u38928 \u35373 \u34892 \u31243 \
+        const initialTab = window.location.hash.substring(1) || 'tab-itinerary';\
+        const initialElement = document.querySelector(`[data-tab="$\{initialTab\}"]`) || document.querySelector('[data-tab="tab-itinerary"]');\
+        showTab(initialTab, initialElement);\
+    \});\
+\
+    // \uc0\u38913 \u31844 \u20999 \u25563 \u37007 \u36655 \
+    function showTab(tabId, element) \{\
+        // \uc0\u38577 \u34255 \u25152 \u26377 \u20839 \u23481 \
+        document.querySelectorAll('.tab-content').forEach(content => \{\
+            content.style.display = 'none';\
+        \});\
+        // \uc0\u39023 \u31034 \u36984 \u20013 \u30340 \u20839 \u23481 \
+        document.getElementById(tabId).style.display = 'block';\
+\
+        // \uc0\u26356 \u26032  Tab Bar \u29376 \u24907 \
+        document.querySelectorAll('.nav-item').forEach(nav => \{\
+            nav.classList.remove('active');\
+        \});\
+        element.classList.add('active');\
+        \
+        // \uc0\u26356 \u26032 \u32178 \u22336  Hash (\u35731 \u20998 \u20139 \u32178 \u22336 \u21487 \u20197 \u35352 \u24471 \u20572 \u22312 \u21738 \u20491 \u38913 \u31844 )\
+        history.pushState(null, null, '#' + tabId);\
+    \}\
+\
+    // \uc0\u36092 \u29289 \u28165 \u21934 \u30340 \u21246 \u36984 \u27171 \u24335 \u20999 \u25563 \
+    function toggleChecked(checkbox) \{\
+        if (checkbox.checked) \{\
+            checkbox.parentNode.classList.add('checked');\
+        \} else \{\
+            checkbox.parentNode.classList.remove('checked');\
+        \}\
+    \}\
+</script>\
+\
+</body>\
+</html>}
